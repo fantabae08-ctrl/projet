@@ -12,6 +12,8 @@ int main (){
             }
             somme= a + b;
             printf("%d + %d=%d\n",a,b,somme);
+            printf("saisir une autre valeur :");
+            scanf("%d",&b);
 
 
 return 0;
