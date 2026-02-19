@@ -10,6 +10,9 @@ int main (){
             else{
              printf("x est negatif",x);
             }
+            somme= a + b;
+            printf("%d + %d=%d\n",a,b,somme);
+
 
 return 0;
 }
